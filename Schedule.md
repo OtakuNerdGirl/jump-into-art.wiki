@@ -2,7 +2,7 @@
 (Program) Finish Programming System for Beta Scene Management, Movement, & Waypoints
 (Design) Finish Greybox; Fix Drawn Map
 
-**OCTOBER 3RD: **
+**OCTOBER 3RD:**
 (Art) Finish First Half of Cave Assets
 (Sound) Most SFX complete (~30 sound effects out of the 40-50 we’ll need)
 (Design) Finish Editing Documentation
