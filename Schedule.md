@@ -29,5 +29,5 @@
 (sound) Finish Canyon Music and Compose Art Gallery Backing Track
 (program) Incorporate Art Assets as Soon as They Are Done; Playtest (edited)
 
-**Google Calendar **
+**Google Calendar**
 https://calendar.google.com/calendar/u/1?cid=OWQwMTAzNGYzOWM4ZDg4MGMwMmZkZWViZDk4NjBjNjUyYWE2NTA2ZjljMjRiOWQzOGUxNDYwNWIwZjQwNjRjZUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t
